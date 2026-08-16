@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kafemat Zrenjanin — fensi ukusi i nezaboravni trenuci. Pogledajte meni i rezervišite sto.">
+  <title>Kafemat — Zrenjanin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petal petal-a"></div>
+  <div class="petal petal-b"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#pocetna">Kafemat</a>
+    <nav id="nav">
+      <a href="#meni">Meni</a>
+      <a href="#prica">Naša priča</a>
+      <a href="#kontakt">Rezervacije</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Otvori meni" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section id="pocetna" class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">KAFEMAT • ZRENJANIN</p>
+        <h1>Dobrodošli u Kafemat</h1>
+        <p class="subtitle">Fensi ukusi. Nezaboravni trenuci.</p>
+        <button class="primary-btn" data-open-reservation>Rezerviši sto</button>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/hero.jpg" alt="Kolač i roze kafa u Kafematu">
+      </div>
+    </section>
+
+    <section id="meni" class="section menu-section">
+      <div class="section-heading">
+        <p class="eyebrow">ZA SVAKO RASPOLOŽENJE</p>
+        <h2>Meni</h2>
+        <p>Biraj omiljeni zalogaj, a mi ćemo se pobrinuti za atmosferu.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Kategorije menija">
+        <button class="filter active" data-filter="predjela">Predjela</button>
+        <button class="filter" data-filter="glavna">Glavna jela</button>
+        <button class="filter" data-filter="dezerti">Dezerti</button>
+        <button class="filter" data-filter="pica">Pića</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card" data-category="predjela">
+          <img src="assets/salad.jpg" alt="Salata">
+          <div>
+            <h3>Kremasta supa od bundeve</h3>
+            <p>Sa pečenim semenkama i kiselim pavlakom.</p>
+            <div class="tags"><span>vegetarijanski</span><span>bez glutena</span></div>
+            <strong>850 RSD</strong>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="glavna">
+          <img src="assets/pasta.jpg" alt="Pasta">
+          <div>
+            <h3>Glavna jela pasta</h3>
+            <p>Sa pečenim orahom i kremastim sosom.</p>
+            <div class="tags"><span>vegetarijanski</span><span>bez glutena</span></div>
+            <strong>1.800 RSD</strong>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="dezerti">
+          <img src="assets/dessert.jpg" alt="Dezert">
+          <div>
+            <h3>Kolač od malina</h3>
+            <p>Fensi ukus i nežan završetak svakog obroka.</p>
+            <div class="tags"><span>vegetarijanski</span><span>bez glutena</span></div>
+            <strong>800 RSD</strong>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pica">
+          <img src="assets/coffee.jpg" alt="Kafa">
+          <div>
+            <h3>Pink latte</h3>
+            <p>Kremasta kafa sa nežnom penom.</p>
+            <div class="tags"><span>bez glutena</span></div>
+            <strong>850 RSD</strong>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="predjela">
+          <img src="assets/salad.jpg" alt="Predjelo">
+          <div>
+            <h3>Prolećna salata</h3>
+            <p>Sezonsko povrće, citrusni dresing i začinsko bilje.</p>
+            <div class="tags"><span>vegetarijanski</span></div>
+            <strong>850 RSD</strong>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="dezerti">
+          <img src="assets/dessert.jpg" alt="Torta">
+          <div>
+            <h3>Signature tortica</h3>
+            <p>Mali ružičasti desert napravljen za posebne trenutke.</p>
+            <div class="tags"><span>vegetarijanski</span></div>
+            <strong>900 RSD</strong>
+          </div>
+        </article>
+      </div>
+
+      <div class="center"><button class="primary-btn" data-open-reservation>Rezerviši sto</button></div>
+    </section>
+
+    <section id="prica" class="story section">
+      <div class="story-image">
+        <img src="assets/chef.jpg" alt="Kuvar priprema jelo">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">OD NAŠE KUHINJE DO TVOG STOLA</p>
+        <h2>Naša priča</h2>
+        <blockquote>„Svako jelo pravimo sa ljubavlju.“</blockquote>
+        <p>Naš glavni kuvar, Milan, inspirisan tradicijom i modernim tehnikama, stvara nezaboravna kulinarska iskustva za svakog gosta. Uživajte u harmoniji ukusa koje pripremamo sa posebnom pažnjom.</p>
+        <button class="primary-btn" data-open-reservation>Rezerviši sto</button>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact section">
+      <div class="contact-info">
+        <p class="eyebrow">PRONAĐI NAS</p>
+        <h2>Dođi na kafu.</h2>
+        <p class="address"><strong>Adresa</strong><br>Kralja Aleksandra I Karađorđevića 12<br>23000 Zrenjanin</p>
+        <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kralja+Aleksandra+I+Karadjordjevica+12%2C+Zrenjanin">Otvori lokaciju na mapi →</a>
+      </div>
+      <div class="hours">
+        <h3>Radno vreme</h3>
+        <p>Pon–Pet: <strong>08:00–00:00</strong></p>
+        <p>Sub–Ned: <strong>09:00–01:00</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">Kafemat</div>
+    <div class="social">
+      <span>Pratite nas</span>
+      <span>Instagram: @kafemat023</span>
+      <span>Facebook: Kafemat ZR</span>
+    </div>
+    <button class="primary-btn" data-open-reservation>Rezerviši sto odmah</button>
+  </footer>
+
+  <div class="modal" id="reservationModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reservationTitle">
+      <button class="close" data-close-reservation aria-label="Zatvori">×</button>
+      <p class="eyebrow">KAFEMAT</p>
+      <h2 id="reservationTitle">Rezerviši sto</h2>
+      <p>Popuni formu i poslaćemo ti potvrdu na ekranu. Za stvarnu rezervaciju možeš povezati formu sa emailom ili servisom za rezervacije.</p>
+      <form id="reservationForm">
+        <label>Ime i prezime<input required name="name" placeholder="Npr. Ana Petrović"></label>
+        <div class="two">
+          <label>Datum<input required type="date" name="date"></label>
+          <label>Vreme<input required type="time" name="time"></label>
+        </div>
+        <label>Broj osoba<select name="people">
+          <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+        </select></label>
+        <button class="primary-btn full" type="submit">Pošalji zahtev</button>
+      </form>
+      <div class="success" id="successMessage" hidden>Hvala! Zahtev je zabeležen. ✨</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
